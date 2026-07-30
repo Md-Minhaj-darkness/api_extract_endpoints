@@ -20,13 +20,13 @@ No external libraries are required.
 ```
 .
 ├── openapi.json
-├── extract_endpoints.py
+├── api_extract_endpoint.py
 └── README.md
 ```
 
 ## Python Script
 
-Create a file named `extract_endpoints.py` and add the following code:
+Create a file named `api_extract_endpoint.py` and add the following code:
 
 ```python
 import json
@@ -46,7 +46,7 @@ Place your `openapi.json` file in the same directory as the script.
 Run:
 
 ```bash
-python extract_endpoints.py
+python api_extract_endpoint.py
 ```
 
 ## Example Output
