@@ -24,21 +24,26 @@ No external libraries are required.
 └── README.md
 ```
 
-## Python Script
+## Installation
 
-Create a file named `api_extract_endpoint.py` and add the following code:
+### 1. Clone the Repository
 
-```python
-import json
-
-with open("openapi.json") as f:
-    spec = json.load(f)
-
-for path, methods in spec["paths"].items():
-    for method in methods:
-        print(method.upper(), path)
+```bash
+git clone https://github.com/your-username/openapi-endpoint-extractor.git
 ```
 
+### 2. Navigate to the Project Directory
+
+```bash
+cd openapi-endpoint-extractor
+```
+### 3. Place Your OpenAPI Specification
+
+Copy your OpenAPI/Swagger specification file into the project directory and rename it to:
+
+```text
+openapi.json
+```
 ## Usage
 
 Place your `openapi.json` file in the same directory as the script.
