@@ -20,7 +20,7 @@ No external libraries are required.
 ```
 .
 ├── openapi.json
-├── api_extract_endpoint.py
+├── api_extract_endpoints.py
 └── README.md
 ```
 
@@ -29,13 +29,13 @@ No external libraries are required.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/openapi-endpoint-extractor.git
+git clone https://github.com/Md-Minhaj-darkness/api_extract_endpoints.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd openapi-endpoint-extractor
+cd api_extract_endpoints
 ```
 ### 3. Place Your OpenAPI Specification
 
@@ -51,7 +51,7 @@ Place your `openapi.json` file in the same directory as the script.
 Run:
 
 ```bash
-python api_extract_endpoint.py
+python api_extract_endpoints.py
 ```
 
 ## Example Output
